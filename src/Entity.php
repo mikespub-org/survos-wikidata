@@ -55,7 +55,7 @@ class Entity
         $site = $lang . 'wiki';
 
         $this->id = $data['id'];
-        $this->label = isset($data['labels'][$lang]) ? $data['labels'][$lang]['value'] : null;
+        $this->label = isset($data['labels'][$lang]) ? $data['labels'][$lang]['value'] : '';
         $this->description = isset($data['descriptions'][$lang]) ? $data['descriptions'][$lang]['value'] : null;
         $this->wiki_url = isset($data['sitelinks'][$site]) ? $data['sitelinks'][$site]['url'] : null;
         $this->aliases = isset($data['aliases'][$lang]) ? collect($data['aliases'][$lang])->pluck('value')->toArray() : [];
